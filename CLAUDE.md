@@ -42,6 +42,8 @@ Always bake in a `date:` set to **now** — the actual current date *and time* t
 
 The URL path comes from the **filename slug** (the portion after the date) via `permalink: /:title/` in `_config.yml`. Jekyll's `:title` permalink variable is the filename-derived slug, *not* the front-matter `title` — changing the front-matter `title` alone does not change the URL. When linking between posts, use the filename slug (e.g., `../fedex-sucks/` from `2026-2-7-fedex-sucks.md`).
 
+**A slug must not be the name of one of mvysny's repos that publishes GitHub Pages.** GitHub serves such a repo's project site at `mvysny.github.io/<repo>/`, ahead of this site, so the post is shadowed: `/puri/` 301-redirects to `puri-ai.de`, the `puri` repo's custom domain. `gh api users/mvysny/repos --paginate -q '.[] | select(.has_pages) | .name'` lists the taken names; `curl -sI https://mvysny.github.io/<slug>/` before pushing should answer 404, not 301.
+
 ## Architecture
 
 Standard Jekyll Now layout — nothing custom beyond a Google Analytics snippet injected in `_layouts/default.html`:

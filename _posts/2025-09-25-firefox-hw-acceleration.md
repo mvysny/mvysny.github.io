@@ -43,7 +43,30 @@ on Nvidia Proprietary drivers this might do nothing.
 
 Search for `GPU #1`: if it says "Description: llvmpipe" then it's using software 3d renderer.
 
-## Nvidia Proprietary
+# Hardware Video Decoding
+
+## Intel, AMD
+
+Go to `about:support` and search for "Codec Support Information".
+If it says "Hardware Decoding": unsupported, read on.
+
+Firefox uses VA-API do decode video. To check whether VA-API works,
+run `vainfo` in terminal (you'll need `sudo apt install vainfo`).
+If this shows error, you'll need to install:
+
+* `sudo apt install mesa-va-drivers` for AMD Radeon (works on Ubuntu 25.10+ only)
+* `sudo apt install nvidia-vaapi-driver` for Nvidia proprietary driver
+
+Restart Firefox and re-check. On Radeon this might be enough; on Nvidia Proprietary
+the decoding might be blacklisted. Try going to `about:config` and set
+`media.ffmpeg.vaapi.enabled` to true and restart Firefox. On Nvidia Proprietary this
+still didn't help, so I gave up.
+
+If hardware video acceleration is blocked with error code
+`FEATURE_HARDWARE_VIDEO_DECODING_DISABLE` or `FEATURE_FAILURE_VIDEO_DECODING_TEST_FAILED` in `about:support`,
+you can override it with `media.hardware-video-decoding.force-enabled=true` and `media.hardware-video-encoding.force-enabled=true`.
+
+## Nvidia Proprietary drivers
 
 When running Firefox from command-line, I noticed `libEGL warning: egl: failed to create dri2 screen`.
 I ran `eglinfo` and all looked good, so I have no idea what's wrong. Also running
@@ -76,28 +99,10 @@ It also mentions that "DRI2 is an X11 extension", which is puzzling since I'm ru
 Firefox is running in Wayland mode too. I guess that Firefox just goes through all offered devices and falls back
 to Device #2 which is llvmpipe software rendering.
 
-# Hardware Video Decoding
+## Vulkan Video: the way out for Nvidia
 
-Go to `about:support` and search for "Codec Support Information".
-If it says "Hardware Decoding": unsupported, read on.
-
-Firefox uses VA-API do decode video. To check whether VA-API works,
-run `vainfo` in terminal (you'll need `sudo apt install vainfo`).
-If this shows error, you'll need to install:
-
-* `sudo apt install mesa-va-drivers` for AMD Radeon (works on Ubuntu 25.10+ only)
-* `sudo apt install nvidia-vaapi-driver` for Nvidia proprietary driver
-
-Restart Firefox and re-check. On Radeon this might be enough; on Nvidia Proprietary
-the decoding might be blacklisted. Try going to `about:config` and set
-`media.ffmpeg.vaapi.enabled` to true and restart Firefox. On Nvidia Proprietary this
-still didn't help, so I gave up.
-
-If hardware video acceleration is blocked with error code
-`FEATURE_HARDWARE_VIDEO_DECODING_DISABLE` or `FEATURE_FAILURE_VIDEO_DECODING_TEST_FAILED` in `about:support`,
-you can override it with `media.hardware-video-decoding.force-enabled=true` and `media.hardware-video-encoding.force-enabled=true`.
-
-# Vulkan Video: the way out for Nvidia
+VA-API worked for me only when disabling the RDD sandbox, which I do not want. But Vulkan Video works even with
+sandbox on, so that's my recommended option. But I guess it's good to have both configured properly: VA-API for mpv, Vulkan Video for LibreWolf.
 
 The VA-API dead-end above isn't really Firefox's fault: the Nvidia proprietary driver simply
 never exposed VA-API the way Mesa does for AMD/Intel. `nvidia-vaapi-driver` is a shim on top of

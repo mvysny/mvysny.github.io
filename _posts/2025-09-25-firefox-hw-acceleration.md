@@ -57,12 +57,7 @@ If this shows error, you'll need to install:
 * `sudo apt install mesa-va-drivers` for AMD Radeon (works on Ubuntu 25.10+ only)
 * `sudo apt install nvidia-vaapi-driver` for Nvidia proprietary driver
 
-Restart Firefox and re-check. On Radeon this might be enough; on Nvidia Proprietary
-the decoding might be blacklisted. Try going to `about:config` and set
-`media.ffmpeg.vaapi.enabled` to true and restart Firefox. On Nvidia Proprietary this
-still didn't help, so I gave up.
-
-If hardware video acceleration is blocked with error code
+Restart Firefox and re-check. If hardware video acceleration is blocked with error code
 `FEATURE_HARDWARE_VIDEO_DECODING_DISABLE` or `FEATURE_FAILURE_VIDEO_DECODING_TEST_FAILED` in `about:support`,
 you can override it with `media.hardware-video-decoding.force-enabled=true` and `media.hardware-video-encoding.force-enabled=true`.
 
@@ -136,6 +131,13 @@ A word of caution: Vulkan Video is still stabilizing. For dedicated players like
 better choice — it tends to draw less power by leaning on the GPU's fixed-function decode block, and it's more
 mature. Vulkan Video's win is *portability*: one API across all three vendors, which is exactly what a browser
 wants. The two will coexist for a while rather than one replacing the other.
+
+## VA-API
+
+On Nvidia Proprietary
+the decoding might be blacklisted. Try going to `about:config` and set
+`media.ffmpeg.vaapi.enabled` to true and restart Firefox. Then you need to disable RDD sandbox, and then it worked.
+But that was a showstopper for me.
 
 # Conclusion
 

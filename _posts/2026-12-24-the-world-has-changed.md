@@ -13,12 +13,15 @@ In 2026, the world of coding has changed completely.
 
 # The Biggest Revolution Of Coding And Learning
 
+I don't code anymore. It took me time to swallow this pill, but now I'm fine with that: I've written enough for loops for 30 years, to bloody know how a next one is going to look like. I love creating things and coding for fun and
+I can continue doing that; I hate debugging customer's Spring and I'll happily leave that to the AI.
+
 Anthropic Claude Opus 4.x was slightly dumb; Opus 5.0 was chatty as hell; Opus 5.5 codes better than me.
-It took me time to internalize, but now I'm fine with that: I've written enough for loops for 30 years, to bloody know how a next one is going to look like. A sound simple architecture brainstormed with Fable, then the code implemented by Opus 5.5, and
+A sound simple architecture brainstormed with Fable, then the code implemented by Opus 5.5, and
 you have anything you want in a snap of a finger.
 The AI is a walking talking coding encyclopedia of facts I can never hope to amass in my tiny brain.
 
-It's a humbling realization, and it's a life lesson that must be experienced and accepted. Because it's one that will free you: accepting your limitations and not trying to pointlessly compete in a futile attempt to know everything, means that you can realize that you have
+It's a humbling realization, and it's a life lesson that must be experienced and accepted. Because it's one that will free you: accepting your limitations and not trying to pointlessly compete in a futile attempt to know everything, means accepting the AI as a partner: it allows you to realize that you have
 a patient tutor at your fingertips that knows everything and is willing to patiently explain a topic from many different angles until you get it. Not static like an article - the knowledge shapeshifts around your way of learning until you get it. This is incredible, amazing, wonderful learning tool that wasn't here in 2025.
 
 ## The Coding Limitation Is You
@@ -32,7 +35,7 @@ programming language still matters I think.
 
 Orca's vision is that you won't even review the code, because it doesn't pack any IDE, which you need for a meaningful code review. I'm not fully there yet: I agree that reviewing the code is pointless, but I think reviewing the architecture, classes, method names, that still makes sense. And maybe not. 2027 could be even wilder. Nobody knows.
 
-# Running Immature Software
+# Running Vibe-Coded Software That's Too Fresh
 
 In the world of old, I could rely on running open-source software next to my private photos:
 the software has been through endless iterations of bug fixes and code reviews;
@@ -76,7 +79,7 @@ a beefly Linux server with a bunch of VMs (with [virtui](https://github.com/mvys
 This is where iOS/iPadOS/Android shows its strength: those OSes were built from the ground up around the idea that
 all apps are strictly isolated from the rest of the OS,
 no exceptions. Crazily, the best client for ADE in the future could be a bloody iPad with a physical keyboard.
-Flatpak can re-create that kind of environment on Linux. On Macs, Gatekeeper and notarization is mandatory only for AppStore apps - for DMGs it's optional and it's often turned off. On Windows: I'm sorry but if you're using Windows and expecting privacy, you're a fucking fool.
+Flatpak can re-create that kind of environment on Linux. On Macs, Gatekeeper and notarization is mandatory only for AppStore apps - for DMGs it's optional and it's often turned off. On Windows: using Windows and expecting privacy, no, can't say that with a straight face :-D
 
 ## Security Of A LLM
 

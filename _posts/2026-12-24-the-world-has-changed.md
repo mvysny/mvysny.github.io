@@ -19,7 +19,7 @@ you have anything you want in a snap of a finger.
 The AI is a walking talking coding encyclopedia of facts I can never hope to amass in my tiny brain.
 
 It's a humbling realization, and it's a life lesson that must be experienced and accepted. Because it's one that will free you: accepting your limitations and not trying to pointlessly compete in a futile attempt to know everything, means that you can realize that you have
-a patient tutor at your fingertips that knows everything and is willing to patiently explain a topic from many different angles until you get it. Akin to an article that shapeshifts around your way of learning. This is incredible, amazing, wonderful learning tool that wasn't here in 2025.
+a patient tutor at your fingertips that knows everything and is willing to patiently explain a topic from many different angles until you get it. Not static like an article - the knowledge shapeshifts around your way of learning until you get it. This is incredible, amazing, wonderful learning tool that wasn't here in 2025.
 
 ## The Coding Limitation Is You
 

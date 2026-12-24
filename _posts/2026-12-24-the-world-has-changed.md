@@ -46,7 +46,7 @@ But today's race isn't about privacy - the race in 2026 is about grabbing the bi
 pie of the user base. And so Orca may be OSS, what's the value of that anymore? Tomorrow the code base could be completely rewritten by AI for all I know,
 and today's code review may be obsolete by tomorrow.
 OSS's value was that a human took precious years out of
-his life to give us a product of his experience; AI can do that in seconds, and I am not sure to trust that yet: I trust the knowledge, but not the experience of the agent yet.
+his life to give us a product of his experience; AI can do that in seconds, and I am not sure to trust that yet: I trust the knowledge, but not the experience and the choices of the agent just yet.
 
 Similarly Herdr: herdr-core looks amazing but
 it's meant to be accessed via SSH by Herdr Desktop/Herdr Mobile; if you're giving those apps

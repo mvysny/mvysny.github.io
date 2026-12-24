@@ -14,7 +14,7 @@ In 2026, the world of coding has changed completely.
 # The Biggest Revolution Of Coding And Learning
 
 Anthropic Claude Opus 4.x was slightly dumb; Opus 5.0 was chatty as hell; Opus 5.5 codes better than me.
-I'm fine with that: I've written enough for loops for 30 years, to bloody know how a next one is going to look like. A sound simple architecture brainstormed with Fable, then the code implemented by Opus 5.5, and
+It took me time to internalize, but now I'm fine with that: I've written enough for loops for 30 years, to bloody know how a next one is going to look like. A sound simple architecture brainstormed with Fable, then the code implemented by Opus 5.5, and
 you have anything you want in a snap of a finger.
 The AI is a walking talking coding encyclopedia of facts I can never hope to amass in my tiny brain.
 

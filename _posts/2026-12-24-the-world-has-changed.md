@@ -80,7 +80,8 @@ Flatpak can re-create that kind of environment on Linux. On Macs, Gatekeeper and
 
 ## Security Of A LLM
 
-Basically coding harness is by essence a security nightmare as it is impossible to contain structurally, and it immediately introduces [trifecta](https://mvysny.github.io/llm-trifecta/) in order to be useful.
+Basically coding harness is by essence a security nightmare: it immediately introduces [trifecta](https://mvysny.github.io/llm-trifecta/) in order to be useful, and so it is impossible to structurally contain the LLM in the harness process itself.
+A container or a VM with no provate data of yours is a bare minimum to run coding harness.
 
 Frontier models are reasonably resistent to prompt injection: even though there's no 100% solution since LLMs are all about probability, in practice they're reasonably usable. Small models are not. Given chance,
 OpenCode will leak your ssh keys. Do not give it that chance: control it from outside, prepare a worktree for it, run it, spin it in a container; after it's done, code-review the PR and merge; the container needs no GitHub access at all.

@@ -87,7 +87,7 @@ OpenCode will leak your ssh keys. Do not give it that chance: control it from ou
 
 This is a huge topic and I do not want to go here just yet.
 
-# Conclusion
+# No Conclusion - The Only Constant Is A Change Itself
 
 2025 is an end of an era, 2026 is a beginning of new era of free code and apps; but you should literally read that as "free love" and I believe that security is more important than ever. The AI revolution is scary, amazing, potentially human-society-changing, crazy, ridiculous; and we get to experience it from the front seat `:popcorn:`
 

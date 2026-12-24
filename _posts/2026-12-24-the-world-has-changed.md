@@ -86,7 +86,7 @@ A container or a VM with no provate data of yours is a bare minimum to run codin
 Frontier models are reasonably resistent to prompt injection: even though there's no 100% solution since LLMs are all about probability, in practice they're reasonably usable. Small models are not. Given chance,
 OpenCode will leak your ssh keys. Do not give it that chance: control it from outside, prepare a worktree for it, run it, spin it in a container; after it's done, code-review the PR and merge; the container needs no GitHub access at all.
 
-This is a huge topic and I do not want to go here just yet.
+This is a huge topic and I do not dare to give any advices here just yet.
 
 # No Conclusion - The Only Constant Is A Change Itself
 

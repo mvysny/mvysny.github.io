@@ -34,12 +34,12 @@ Orca's vision is that you won't even review the code, because it doesn't pack an
 
 # Running Immature Software
 
-In the world of old, I could rely on running open-source software next to my data:
+In the world of old, I could rely on running open-source software next to my private photos:
 the software has been through endless iterations of bug fixes and code reviews;
-given enough eyeballs, all bugs are shallow.
+given enough eyeballs, all bugs are shallow, right?
 
-That's slightly inaccurate. Given enough eyeballs *and time*, all bugs are shallow.
-We don't have the time. Today's IDEs (or ADEs - Agentic Development Environments) we're using (Orca, Horda, Herdr) didn't exist
+Wellm that statement is slightly inaccurate. Given enough eyeballs *and time*, all bugs are shallow.
+We don't have the time anymore. Today's IDEs (or ADEs - Agentic Development Environments) we're using (Orca, Horda, Herdr) didn't exist
 9 months ago; now today they're more complex and popular than IDEA. No human had any time to review it; and I'm not completely sure to fully trust AI reviews.
 
 But today's race isn't about privacy - the race in 2026 is about grabbing the biggest

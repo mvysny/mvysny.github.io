@@ -73,10 +73,10 @@ your Claude CLI running in a VM, and today's networks
 are more than capable to handle that. So, you no longer need beefy machine for development; or rather, you need
 a beefly Linux server with a bunch of VMs (with [virtui](https://github.com/mvysny/virtui/) to manage VM memory), and a thin 15" terminal with nice screen and lovely keyboard.
 
-This is where iOS/iPadOS/Android shows its strength:
+This is where iOS/iPadOS/Android shows its strength: those OSes were built from the ground up around the idea that
 all apps are strictly isolated from the rest of the OS,
 no exceptions. Crazily, the best client for ADE in the future could be a bloody iPad with a physical keyboard.
-Flatpak can re-create that environment on Linux. On Macs, Gatekeeper and notarization is mandatory only for AppStore apps - for DMGs it's optional and it's often turned off. On Windows: I'm sorry but if you're using Windows and expecting privacy, you're a fucking fool.
+Flatpak can re-create that kind of environment on Linux. On Macs, Gatekeeper and notarization is mandatory only for AppStore apps - for DMGs it's optional and it's often turned off. On Windows: I'm sorry but if you're using Windows and expecting privacy, you're a fucking fool.
 
 ## Security Of A LLM
 
